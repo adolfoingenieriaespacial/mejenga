@@ -1,8 +1,10 @@
 /* Cómo se llaman el juego, los equipos y sus estadios. Los equipos son inventados, y quien juega les puede cambiar el nombre en Opciones.
    Todos los nombres están aquí y en ningún otro archivo: con otro nombres.js, el mismo juego lleva otros.
 
-   APP: lo que queda debajo del ícono. El avance de cada persona se guarda con ese nombre: si se cambia, empieza de cero.
+   JUEGO: en la portada y en lo que se comparte. Si son tres palabras, la del medio va en grande, con la rueda de carreta en la primera «o». El avance de cada persona se guarda con ese nombre: si se cambia, empieza de cero.
+   APP: debajo del ícono y en una de las vallas.
    equipo: hasta 16 letras. siglas: hasta 3, para el escudo y el marcador. estadio: hasta 30. */
+const JUEGO='Mejenga';
 const APP='Mejenga';
 const AVISO='Los equipos son inventados. Sus nombres se cambian en Opciones.';          // va en la portada, abajo
 const NOMBRES={
