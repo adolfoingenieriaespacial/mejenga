@@ -41,6 +41,6 @@ El número de versión se ve en la portada.
 | `node pruebas/kits.js` | Que en los noventa cruces, en las dos canchas, se distingan los dos equipos y sus porteros, también en el mapa |
 | `node pruebas/estadios.js` | Que las fichas estén bien llenas, que todo gire junto con la cancha y la gradería tenga profundidad y el tamaño de quien se sienta en ella, y que cada partido se juegue donde el local |
 
-El yigüirro de la portada y de los íconos está dibujado para el juego: es el grupo `yig` de `src/body.html`.
+El jugador de la portada y de los íconos es el mismo modelo de los del partido, con uniforme neutro. Lo dibuja `python3 figuras/logo.py`, que escribe `src/jugador.png` y los cuatro `icono-*.png`.
 
 Letra: Barlow Condensed, licencia SIL OFL 1.1 (ver `LICENCIA-letra-Barlow-Condensed.txt`).

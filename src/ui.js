@@ -45,7 +45,7 @@ const VIEWS={
   TITLE(){
     const c=tour?`Seguís con ${tour.user.short}, partido ${cupGame()} de 6`:'Ganá 6 partidos y sos campeón';
     const l=liga&&liga.stage!=='out'&&liga.stage!=='done'?`Seguís con ${liga.user.short}, ${ligaRound().toLowerCase()}`:'Todos contra todos, 9 jornadas';
-    return `<div class="hero"><h1 class="logo"><svg viewBox="-100 -96 200 200" aria-hidden="true"><use href="#yig"/></svg>Mejenga</h1></div>
+    return `<div class="hero"><h1 class="logo"><img src="data:image/png;base64,@JUGADOR@" alt="">Mejenga</h1></div>
       <div class="panel">${btn('play',tour?'Seguir la copa':'Jugar la copa','main',c,'copa')}${btn('play','Torneo Apertura','',l,'liga')}${btn('play','Partido amistoso','','Vos elegís los dos equipos','amistoso')}
       <p class="pair">${btn('help','Cómo jugar','low')}${btn('opts','Opciones','low')}</p>
       <p class="fine">${AVISO} Versión ${VERSION}.</p></div>`;

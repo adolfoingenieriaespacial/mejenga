@@ -91,7 +91,7 @@ h2{font-size:clamp(30px,8vmin,40px);line-height:1.05;text-align:center;margin-bo
 #menu.m-title::before,#menu.m-title::after{display:none}
 .hero{container-type:size;flex:1 1 0;min-height:128px;display:grid;place-items:center;overflow:hidden;background:rgba(11,31,85,.42)}
 .logo{color:#fff;line-height:.8;font-size:min(24vw,9vh);font-size:min(25cqw,31cqh);text-align:center;text-transform:uppercase;text-shadow:0 .04em 0 var(--rojo),0 .08em 0 var(--noche),0 0 .22em rgba(11,31,85,.75)}
-.logo svg{width:2em;height:2em;margin:0 auto -.15em}
+.logo img{display:block;height:2.3em;margin:0 auto -.1em}
 @keyframes gira{to{transform:rotate(360deg)}}
 .panel{background:var(--azul);border-top:7px solid;border-image:linear-gradient(90deg,#fff 0 25%,var(--rojo) 25% 75%,#fff 75%) 1;padding:4px max(5vw,16px,env(safe-area-inset-right,0px)) calc(env(safe-area-inset-bottom,0px) + 12px) max(5vw,16px,env(safe-area-inset-left,0px))}
 .panel .fine{margin-top:10px}
