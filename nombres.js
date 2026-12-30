@@ -1,4 +1,4 @@
-/* Cómo se llaman el juego, los equipos, sus estadios y sus jugadores. Los equipos son inventados, y quien juega les puede cambiar el nombre en Opciones.
+/* Cómo se llaman el juego, los equipos, sus estadios y sus jugadores. Los equipos y los jugadores son inventados, y quien juega les puede cambiar el nombre en Opciones.
    Todos los nombres están aquí y en ningún otro archivo: con otro nombres.js, el mismo juego lleva otros.
 
    JUEGO: en la portada y en lo que se comparte. Si son tres palabras, la del medio va en grande, con la rueda de carreta en la primera «o». El avance de cada persona se guarda con ese nombre: si se cambia, empieza de cero.
@@ -7,7 +7,7 @@
    jugadores: los once, del 1 al 11, también inventados. Hasta 10 letras: el nombre va encima del que uno maneja, y uno largo sale más apretado. */
 const JUEGO='Mejenga';
 const APP='Mejenga';
-const AVISO='Nombres inventados: el juego no tiene relación con ningún club ni jugador. Los de los equipos se cambian en Opciones.';          // va en la portada, abajo
+const AVISO='Nombres inventados: el juego no tiene relación con ningún club ni jugador. Se cambian en Opciones.';          // va en la portada, abajo
 const NOMBRES={
   HER:{ equipo:'Cafetal',  siglas:'CAF', estadio:'Estadio El Beneficio',  // Heredia
     jugadores:['Carvallo','Quirol','Arana','Rubino','Brawn','Juarros','Fulton','Cruces','Lesmes','Aguilera','Bravino'] },
