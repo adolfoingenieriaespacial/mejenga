@@ -168,6 +168,7 @@ fieldset button{min-height:52px;border-radius:12px;background:var(--noche);font-
 .cup{position:relative;width:min(230px,38vh);margin:0 auto 12px;display:grid;place-items:center}.cup svg{animation:gira 14s linear infinite}.cup .crest{position:absolute}
 @media(max-height:430px){.how{grid-template-columns:1fr 1fr;gap:10px 18px}.how li{grid-template-columns:70px 1fr;font-size:15px;line-height:1.3}.pic i{width:56px;height:56px;font-size:18px}.pic .c{font-size:15px}.pic .n{width:27px;height:27px;font-size:16px}.versus p{gap:9px}.bars{grid-template-columns:1fr 1fr;gap:5px 22px;margin:12px 0 10px}#menu:not(.m-title){padding-top:10px;padding-bottom:10px}#menu.m-help:not(.m-title)>.how,#menu.m-help:not(.m-title)>.main{max-width:none}.teams button{min-height:58px}.btn{min-height:46px;margin-top:9px}.btn.main{min-height:52px}.btn b{font-size:22px}.btn.main b{font-size:25px}.panel .fine{display:none}.card{padding:14px}.score>b{font-size:42px}.cup{display:none}h2{margin-bottom:8px}}
 @media(max-height:640px) and (orientation:portrait){.versus .crest{--s:52px!important}.versus p{gap:7px}.bars{gap:3px;margin:9px 0 8px}.steps li{padding:4px 0 3px}.m-cup .lead,.m-liga .lead{margin-bottom:4px}}
+@media(max-width:359px){.men li{gap:4px;font-size:13px}.men b{font-size:16px}.men .s{width:15px;height:15px}}
 @media(prefers-reduced-motion:reduce){.logo svg,.cup svg,#bA.now{animation:none}}
 </style>
 </head>
@@ -207,31 +208,31 @@ fieldset button{min-height:52px;border-radius:12px;background:var(--noche);font-
    JUEGO: en la portada y en lo que se comparte. Si son tres palabras, la del medio va en grande, con la rueda de carreta en la primera «o». El avance de cada persona se guarda con ese nombre: si se cambia, empieza de cero.
    APP: debajo del ícono y en una de las vallas.
    equipo: hasta 16 letras. siglas: hasta 3, para el escudo y el marcador. estadio: hasta 30.
-   jugadores: los once, del 1 al 11, también inventados. Cortos, porque el nombre va encima del que uno maneja: hasta 7 letras, y el portero 8. */
+   jugadores: los once, del 1 al 11, también inventados. Hasta 10 letras: el nombre va encima del que uno maneja, y uno largo sale más apretado. */
 const JUEGO='Mejenga';
 const APP='Mejenga';
-const AVISO='Equipos y jugadores inventados. Los nombres de los equipos se cambian en Opciones.';          // va en la portada, abajo
+const AVISO='Nombres inventados: el juego no tiene relación con ningún club ni jugador. Los de los equipos se cambian en Opciones.';          // va en la portada, abajo
 const NOMBRES={
   HER:{ equipo:'Cafetal',  siglas:'CAF', estadio:'Estadio El Beneficio',  // Heredia
-    jugadores:['Sabas','Toño','Lorenzo','Bernabé','Moncho','Elio','Quique','Dago','Polo','Ciro','Rafa'] },
+    jugadores:['Carvallo','Quirol','Arana','Rubino','Brawn','Juarros','Fulton','Cruces','Lesmes','Aguilera','Bravino'] },
   ALA:{ equipo:'Antorcha', siglas:'ANT', estadio:'Estadio La Hoguera',    // Alajuela
-    jugadores:['Fermín','Chalo','Urías','Goyo','Tomás','Noel','Bruno','Lino','Jacobo','Milo','Isra'] },
+    jugadores:['Ortegal','Piñero','Matarranz','Gonzalvo','Molinar','Wilton','Micheli','Sousa','Cisternas','Peris','Díez'] },
   TIB:{ equipo:'Guaria',   siglas:'GUA', estadio:'Estadio El Invernadero', // Tibás
-    jugadores:['Macario','Güicho','Timoteo','Pancho','Roque','Cheo','Valdo','Nicanor','Lucho','Samu','Eloy'] },
+    jugadores:['Madrigal','Traylor','Morla','Weston','Escobedo','Vicuña','Gerston','Sotelo','Willems','Torrens','Paradelo'] },
   CAR:{ equipo:'Irazú',    siglas:'IRZ', estadio:'Estadio El Cráter',     // Cartago
-    jugadores:['Horacio','Lencho','Ulises','Rogelio','Chema','Gaspar','Nando','Mateo','Tito','Joaco','Edo'] },
+    jugadores:['Briones','Barajas','Quiroga','Cordeiro','Mesía','Florit','Morante','Lopera','Hernando','Villalba','Gonzaga'] },
   PUN:{ equipo:'Faro',     siglas:'FAR', estadio:'Estadio La Punta',      // Puntarenas
-    jugadores:['Onel','Camilo','Nazario','Fico','Medardo','Santi','Tavo','Gero','Beto','Dimas','Román'] },
+    jugadores:['Pinedo','Gomis','Villalonga','Degas','Cordón','Tejera','Castrejón','Segarra','Rodrigo','Camacho','Coll'] },
   SIS:{ equipo:'Chirripó', siglas:'CHI', estadio:'Estadio Los Crestones', // San Isidro de El General
-    jugadores:['Valente','Chus','Pascual','Tadeo','Rufino','Lázaro','Gabo','Memo','Nacho','Simón','Fabio'] },
+    jugadores:['Ayú','Rodero','Nuño','Ferrándiz','Aguiló','Aguerre','Amado','Rentero','Alvaredo','Porres','Sequera'] },
   GRE:{ equipo:'Trapiche', siglas:'TRA', estadio:'Estadio El Cañal',      // Grecia
-    jugadores:['Trino','Pepe','Donato','Marcial','Cundo','Saúl','Guille','Lalo','Juancho','Nico','Ramiro'] },
+    jugadores:['Moreda','Salés','Chávez','Espinel','Sotillo','Pinell','Pintos','Mendía','Jorge','Lope','Caraballo'] },
   QUE:{ equipo:'Aguacero', siglas:'AGU', estadio:'Estadio El Paraguas',   // Ciudad Quesada
-    jugadores:['Zenón','Paco','Félix','Chente','Hilario','Tulio','Maxi','Rufo','Nolasco','Luca','Otto'] },
+    jugadores:['Veiga','Evers','Castilla','Piedrola','Agüera','Valverdú','Vanegas','Martino','Vidales','Cerdán','Cordovez'] },
   PIT:{ equipo:'Piñal',    siglas:'PIÑ', estadio:'Estadio La Corona',     // Pital
-    jugadores:['Quintín','Gonza','Teófilo','Plácido','Cirilo','Mauro','Ivo','Sixto','Beltrán','Nano','Eladio'] },
+    jugadores:['Cruzado','Martins','Rodeiro','Perea','Ramis','Azofra','Bolaño','Villar','Torralba','Campell','Vegas'] },
   BEL:{ equipo:'Colmena',  siglas:'COL', estadio:'Estadio El Panal',      // Belén
-    jugadores:['Zacarías','Eliseo','Pastor','Tello','Genaro','Liborio','Rómulo','Modesto','Chepe','Abel','Fausto'] }
+    jugadores:['Alvariño','Mera','Moraleda','Ordoño','Morella','Muñiz','Fidalgo','Salgar','Pimentel','Foncea','Fernanz'] }
 };
 
 /* ---------- 1. TEAM DATA (edit freely) ----------
@@ -284,7 +285,7 @@ call();
 const $=id=>document.getElementById(id);
 const cv=$('cv'), ctx=cv.getContext('2d');
 const R=4;                                // canvas pixels per view unit
-const VERSION='13, prueba 1';             // shown on the title screen; it goes up with every version worth keeping
+const VERSION='13';             // shown on the title screen; it goes up with every version worth keeping
 const TOP=16;                             // the view starts at y 16
 let VIEW=[320,208], ZOOM=1, W, VH, H;     // what you see of the pitch, in units. On a phone it is less, so that the players are bigger
 let UI=1;                                 // and what keeps the map and the marks there at the size they always had
@@ -1868,6 +1869,7 @@ const MARKS={
   fly:'M-6 10-7 1-10-3-8-5-5-2-6-9-3.6-9.5-2-3-1.5-11 1-11 1.2-3 3-10 5.4-9.4 4.4-2 7-7 9-6 6 3 5 10z'
 }, SHAPES={}; for(const k in MARKS) SHAPES[k]=new Path2D(MARKS[k]);
 function mark(k,x,y,r){ const s=r/10; ctx.save(); ctx.translate(x,y); ctx.scale(s,s); ctx.lineJoin='round'; ctx.strokeStyle='#0b1f55'; ctx.lineWidth=1.8/s; ctx.stroke(SHAPES[k]); ctx.fillStyle='#ffc72c'; ctx.fill(SHAPES[k]); ctx.restore(); }
+const TAG=36;                                             // how wide the name over the one you have can be: the letters of a longer one are narrower
 function drawMarks(){
   const p=M.control; if(!p || M.demo || M.phase==='goal' || M.phase==='sede') return;
   for(const o of players) if(o.gift&&o!==p&&!o.act&&onScreen(o)){ const [x,y0,k]=see(o), y=y0-34*k-5*UI; if(y>TOP+4) mark(o.gift,x,y,4.2*UI); }
@@ -1880,11 +1882,11 @@ function drawMarks(){
   }
   if(p.act) return;                                       // nothing over him while he does it
   ctx.font='700 9px Compas,sans-serif'; ctx.textAlign='center'; ctx.textBaseline='middle';
-  const tag=M.phase==='kickoff'||M.clock<2?'VOS':p.name.toUpperCase(), w=ctx.measureText(tag).width/2+3, e=(w+(p.gift?8:2))*UI;           // first that it is you, and then who you are
+  const tag=M.phase==='kickoff'||M.clock<2?'VOS':p.name.toUpperCase(), w=Math.min(ctx.measureText(tag).width,TAG)/2+3, e=(w+(p.gift?8:2))*UI;           // first that it is you, and then who you are
   sign(clamp(px,e,W-e),Math.max(TOP+13*UI,py-34*pk-5*UI)+Math.sin(clock*6)*1.2*UI,()=>{
     ctx.fillStyle='#12307c'; path([[-w,-11],[w,-11],[w,0],[4.5,0],[0,5],[-4.5,0],[-w,0]],true); ctx.fill();
     ctx.fillStyle='#ffc72c'; path([[1-w,-10],[w-1,-10],[w-1,-1],[4,-1],[0,3.4],[-4,-1],[1-w,-1]],true); ctx.fill();
-    ctx.fillStyle='#12307c'; ctx.fillText(tag,0,-5); if(p.gift) mark(p.gift,w+3,-9,4.4); });
+    ctx.fillStyle='#12307c'; ctx.fillText(tag,0,-5,TAG); if(p.gift) mark(p.gift,w+3,-9,4.4); });
   const mate=ball.owner===p||coming(p)&&!p.air?M.mate:null; if(!mate||mate===p) return;
   const [mx,my,mk]=see(mate), m=offMark(mate), d=Math.hypot(mx-px,my-py)||1, ux=m?Math.cos(m.a):(mx-px)/d, uy=m?Math.sin(m.a):(my-py)/d; if(!m) ring(mx,my,mk,'#8fd3ff');
   else sign(m.x,m.y,()=>{ const c=Math.cos(m.a), s=Math.sin(m.a), on=m.free?'#8fd3ff':'#0b1f55', off=m.free?'#0b1f55':'#8fd3ff'; ctx.fillStyle=on; ctx.strokeStyle=off; ctx.lineWidth=1.1;       // his number: light when he is free, dark when he is marked

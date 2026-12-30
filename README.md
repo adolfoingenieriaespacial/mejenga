@@ -6,7 +6,7 @@ Fútbol de recreativa con diez equipos inventados de Costa Rica: escogés equipo
 
 Es gratis y se juega en el navegador, en el teléfono o en la computadora. Tiene copa, torneo y partidos amistosos, con cinco niveles de dificultad, y doce partidos por rescatar: duran un minuto, o poco más, y empiezan casi perdidos. El avance se guarda en el aparato de cada quien; no hay cuentas ni servidor.
 
-Los equipos y sus jugadores son inventados. Los uniformes, los escudos y los estadios están dibujados para el juego, inspirados en lugares de Costa Rica, y el juego no tiene relación con ningún club, liga ni federación. Cada quien puede cambiar los nombres de los equipos en Opciones, y solo cambian en su aparato.
+Los nombres de los equipos y de los jugadores son inventados. Los uniformes, los escudos y los estadios están dibujados para el juego, inspirados en lugares de Costa Rica, y el juego no tiene relación con ningún club, jugador, liga ni federación. Cada quien puede cambiar los nombres de los equipos en Opciones, y solo cambian en su aparato.
 
 El número de versión se ve en la portada.
 

@@ -4,29 +4,29 @@
    JUEGO: en la portada y en lo que se comparte. Si son tres palabras, la del medio va en grande, con la rueda de carreta en la primera «o». El avance de cada persona se guarda con ese nombre: si se cambia, empieza de cero.
    APP: debajo del ícono y en una de las vallas.
    equipo: hasta 16 letras. siglas: hasta 3, para el escudo y el marcador. estadio: hasta 30.
-   jugadores: los once, del 1 al 11, también inventados. Cortos, porque el nombre va encima del que uno maneja: hasta 7 letras, y el portero 8. */
+   jugadores: los once, del 1 al 11, también inventados. Hasta 10 letras: el nombre va encima del que uno maneja, y uno largo sale más apretado. */
 const JUEGO='Mejenga';
 const APP='Mejenga';
-const AVISO='Equipos y jugadores inventados. Los nombres de los equipos se cambian en Opciones.';          // va en la portada, abajo
+const AVISO='Nombres inventados: el juego no tiene relación con ningún club ni jugador. Los de los equipos se cambian en Opciones.';          // va en la portada, abajo
 const NOMBRES={
   HER:{ equipo:'Cafetal',  siglas:'CAF', estadio:'Estadio El Beneficio',  // Heredia
-    jugadores:['Sabas','Toño','Lorenzo','Bernabé','Moncho','Elio','Quique','Dago','Polo','Ciro','Rafa'] },
+    jugadores:['Carvallo','Quirol','Arana','Rubino','Brawn','Juarros','Fulton','Cruces','Lesmes','Aguilera','Bravino'] },
   ALA:{ equipo:'Antorcha', siglas:'ANT', estadio:'Estadio La Hoguera',    // Alajuela
-    jugadores:['Fermín','Chalo','Urías','Goyo','Tomás','Noel','Bruno','Lino','Jacobo','Milo','Isra'] },
+    jugadores:['Ortegal','Piñero','Matarranz','Gonzalvo','Molinar','Wilton','Micheli','Sousa','Cisternas','Peris','Díez'] },
   TIB:{ equipo:'Guaria',   siglas:'GUA', estadio:'Estadio El Invernadero', // Tibás
-    jugadores:['Macario','Güicho','Timoteo','Pancho','Roque','Cheo','Valdo','Nicanor','Lucho','Samu','Eloy'] },
+    jugadores:['Madrigal','Traylor','Morla','Weston','Escobedo','Vicuña','Gerston','Sotelo','Willems','Torrens','Paradelo'] },
   CAR:{ equipo:'Irazú',    siglas:'IRZ', estadio:'Estadio El Cráter',     // Cartago
-    jugadores:['Horacio','Lencho','Ulises','Rogelio','Chema','Gaspar','Nando','Mateo','Tito','Joaco','Edo'] },
+    jugadores:['Briones','Barajas','Quiroga','Cordeiro','Mesía','Florit','Morante','Lopera','Hernando','Villalba','Gonzaga'] },
   PUN:{ equipo:'Faro',     siglas:'FAR', estadio:'Estadio La Punta',      // Puntarenas
-    jugadores:['Onel','Camilo','Nazario','Fico','Medardo','Santi','Tavo','Gero','Beto','Dimas','Román'] },
+    jugadores:['Pinedo','Gomis','Villalonga','Degas','Cordón','Tejera','Castrejón','Segarra','Rodrigo','Camacho','Coll'] },
   SIS:{ equipo:'Chirripó', siglas:'CHI', estadio:'Estadio Los Crestones', // San Isidro de El General
-    jugadores:['Valente','Chus','Pascual','Tadeo','Rufino','Lázaro','Gabo','Memo','Nacho','Simón','Fabio'] },
+    jugadores:['Ayú','Rodero','Nuño','Ferrándiz','Aguiló','Aguerre','Amado','Rentero','Alvaredo','Porres','Sequera'] },
   GRE:{ equipo:'Trapiche', siglas:'TRA', estadio:'Estadio El Cañal',      // Grecia
-    jugadores:['Trino','Pepe','Donato','Marcial','Cundo','Saúl','Guille','Lalo','Juancho','Nico','Ramiro'] },
+    jugadores:['Moreda','Salés','Chávez','Espinel','Sotillo','Pinell','Pintos','Mendía','Jorge','Lope','Caraballo'] },
   QUE:{ equipo:'Aguacero', siglas:'AGU', estadio:'Estadio El Paraguas',   // Ciudad Quesada
-    jugadores:['Zenón','Paco','Félix','Chente','Hilario','Tulio','Maxi','Rufo','Nolasco','Luca','Otto'] },
+    jugadores:['Veiga','Evers','Castilla','Piedrola','Agüera','Valverdú','Vanegas','Martino','Vidales','Cerdán','Cordovez'] },
   PIT:{ equipo:'Piñal',    siglas:'PIÑ', estadio:'Estadio La Corona',     // Pital
-    jugadores:['Quintín','Gonza','Teófilo','Plácido','Cirilo','Mauro','Ivo','Sixto','Beltrán','Nano','Eladio'] },
+    jugadores:['Cruzado','Martins','Rodeiro','Perea','Ramis','Azofra','Bolaño','Villar','Torralba','Campell','Vegas'] },
   BEL:{ equipo:'Colmena',  siglas:'COL', estadio:'Estadio El Panal',      // Belén
-    jugadores:['Zacarías','Eliseo','Pastor','Tello','Genaro','Liborio','Rómulo','Modesto','Chepe','Abel','Fausto'] }
+    jugadores:['Alvariño','Mera','Moraleda','Ordoño','Morella','Muñiz','Fidalgo','Salgar','Pimentel','Foncea','Fernanz'] }
 };
